@@ -7,7 +7,7 @@ public:
 
         int n=x;
 
-        long long rev=0;
+        long rev=0;
 
         while(n!=0){
             int lastdigit=n%10;
